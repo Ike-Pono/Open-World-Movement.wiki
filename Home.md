@@ -7,7 +7,7 @@
 This is the community maintained wiki covering the Open World Movement. It is a working document explaining the history of the Open World Movement as it unfolds. This is meant to be a collaborative document. Contributions and edits are encouraged. For discussions about the document please use https://gitter.im/Ike-pono/Open-World-Movement. Please see the https://github.com/Ike-Pono/Open-World-Movement/blob/master/README.md for guidance on contributing to this document.
 
 # 'Ike Pono
-## To see clearly; to know definitely; certain knowledge. - Hawaiian Dictionary
+_To see clearly; to know definitely; certain knowledge. - Hawaiian Dictionary_
 
 ### SUMMARY
 In 2014, Pia Mancini, a political scientist and activist from Argentina , made the call for action saying, "... we are 21st century citizens doing our very best to interact with 19th century designed institutions built with an information technology of the 15th century. I am convinced that it is up to us to design the political and economic systems for the internet generation."  Mancini's words summed up a movement, being articulated by numerous thought leaders, to transform the democratic systems of the time. 'Ike Pono is shorthand for the work by thought leaders, like Mancini, to explain this movement, reveal its founders, examine its tools and provide a vision of what the political and economic systems of the internet generation will look like. 
