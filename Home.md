@@ -2,9 +2,9 @@
 
 [![Documentation chat](https://img.shields.io/badge/gitter-Docs%20chat-4AB495.svg)](https://gitter.im/Ike-pono/Open-World-Movement)
 
-> Ike Pono wiki covering all things related to the Open World movement.
+> Ike Pono wiki covering all things related to the Open World Movement.
 
-This is the community maintained wiki covering the Open World Movement. It includes information on the Open World Movement. This is meant to be a collaborative document outlining the movement and linking to related projects. Contributions and edits are encouraged. For discussions about the document please use https://gitter.im/Ike-pono/Open-World-Movement.
+This is the community maintained wiki covering the Open World Movement. It is a working document explaining the history of the Open World Movement as it unfolds. This is meant to be a collaborative document. Contributions and edits are encouraged. For discussions about the document please use https://gitter.im/Ike-pono/Open-World-Movement.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
