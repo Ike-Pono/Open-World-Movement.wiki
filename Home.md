@@ -1,13 +1,11 @@
 # Welcome to the Open World Movement Wiki!
 
-[![Documentation chat](https://img.shields.io/badge/gitter-Docs%20chat-4AB495.svg)](https://gitter.im/Ike-pono/Blockchain-voting)
+[![Documentation chat](https://img.shields.io/badge/gitter-Docs%20chat-4AB495.svg)](https://gitter.im/Ike-pono/Open-World-Movement)
 [![standard-readme compliant](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 
 > Ike Pono wiki covering all things related to the Open World movement.
 
-This is the community maintained wiki covering all sorts of  information on the next-generation peer-to-peer technology platform built by the Ethereum Foundation, including **Ethereum**, _the generalized blockchain for smart contract development_, as well as sister protocols like **[Whisper](https://github.com/ethereum/wiki/wiki/Whisper-pages)**, _the private low-level datagram communication platform_, and **[Swarm](http://swarm-gateways.net/bzz:/theswarm.eth/)**, a distributed storage platform and content distribution service. See [here](https://github.com/ethereum/wiki/wiki/Ethereum-introduction) for an introduction, and other pages in the sidebar.
-
-Also check out https://docs.ethhub.io/.<!--At a quick glance, this looks like a decent site worth looking into for newbies and pros.-->
+This is the community maintained wiki covering the Open World Movement. It includes information on the Open World Movement. This is meant to be a collaborative document outlining the movement and linking to related projects. Contributions and edits are encouraged. For discussions about the document please use https://gitter.im/Ike-pono/Open-World-Movement.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
