@@ -7,17 +7,17 @@
 This is the community maintained wiki covering the Open World Movement. It is a working document explaining the history of the Open World Movement as it unfolds. This is meant to be a collaborative document. Contributions and edits are encouraged. For discussions about the document please use https://gitter.im/Ike-pono/Open-World-Movement. Please see the https://github.com/Ike-Pono/Open-World-Movement/blob/master/README.md for guidance on contributing to this document.
 
 
-'Ike Pono
+# 'Ike Pono
 
 To see clearly; to know definitely; certain knowledge. - Hawaiian Dictionary
 
-SUMMARY
+## SUMMARY
 
 In 2014, Pia Mancini, a political scientist and activist from Argentina[1], made the call for action saying, "... we are 21st century citizens doing our very best to interact with 19th century designed institutions built with an information technology of the 15th century. I am convinced that it is up to us to design the political and economic systems for the internet generation."[2] Mancini's words summed up a movement, being articulated by numerous thought leaders, to transform the democratic systems of the time. 'Ike Pono is shorthand for the work by those thought leaders to explain this movement, reveal its foundations, examine its tools and provide a vision of what the political and economic systems of the internet generation will look like. 
 
 Daniel Tokaji begins the discussion explaining the democratic system in the U.S., the rationale behind it, and it's shortcomings. Don Tapscott follows with four principles collaboration, transparency, sharing and empowerment , that are driving the movement from the industrial age into the age of networked intelligence. Each principle is then broken down by various thought leaders explaining how it was founded, and the tools that have emerged. The tools from the first three principles are combined together in the fourth principle with a vision for a new tool, unlocking the full potential of this movement.
 
-REPRESENTATIVE DEMOCRACY
+## REPRESENTATIVE DEMOCRACY
 
 The United State's constitution laid the ground work for it to become the first modern democratic nation. This was done during an age when monarchies ruled over much of the world. The U.S. model was known as an 'experiment' of sorts that continues to play out today. However, the U.S. was not a pure democracy where everybody votes on everything but rather a republican system of government or representative democracy.[3] In this system, laws were made by elected representatives rather than directly by the people.
 
@@ -25,15 +25,11 @@ A republican system of government was chosen for several reasons. Daniel Tokaji 
 
 However, many argued that the republican system neither controlled the effects of factions nor ensured the wisdom of those elected. Unsatisfied, voters were compelled communicate with their elected representatives by implementing advocacy tactics to put pressure on them to act on their interests. Voters participated in: (Civic movements, progressiveism, modern day advocacy groups like Indivisible) Civic groups like the Tea Party and Indivisible (talk about founders).
 
-1.                   Town Halls
-
-2.                   Other local public events
-
-3.                   District office visits
-
-4.                   Coordinated calls
-
-5.                   Petitions
+1. Town Halls
+2. Other local public events
+3. District office visits
+4. Coordinated calls
+5. Petitions
 
 Elected representatives tried to communicate by... and to reach back to their voters by... broadcasting, grouping emails, but link between voters interests and legislative action is obscured at best.
 
@@ -43,7 +39,7 @@ The results show how the republican system has weaknesses. Few people argue that
 
 Ike Pono is the result of trying to overcome these weaknesses. Don Tapscott, an author, consultant and speaker, who specializes in organizational transformation and the role of technology in business and society[6] described how this change in how we govern ourselves as "Open World", a movement driven by four principles, collaboration, transparency, sharing, and empowerment. 
 
-COLLABORATION
+## COLLABORATION
 
 Tapscott's first principle is collaboration. He taught that the Internet of today is a platform for computation. "The Internet is becoming a giant global computer, and every time you go on it, you upload a video, you do a Google search, you remix something, you're programming this big global computer that we all share. Humanity is building a machine, and this enables us to collaborate in new ways. Collaboration can occur on an astronomical basis."[7] 
 
@@ -55,39 +51,36 @@ Von Ahn settled on the idea of digitizing books. Instead of random symbols, Von 
 
 The second component of Shirky's cognitive surplus, automating the management of information, was embodied in a tool in which allowed the users to not only produce small units of work but also contribute to the design of the system itself. It was the wiki.
 
-Wikiwiki
+### Wikiwiki
 
 It was Ward Cunningham's first Hawaiian word he learned as they were trying to direct him to the wiki wiki bus between terminals in Hawaii.  Wiki is a Hawaiian word that means quick and so wiki wiki means very quick. Cunningham had been interested in making cards about how ideas moved through his company. Initially, the system was built on the assumption that if you wanted to make a link to another card you would know what was on the other card and it would already exist. However, when he talked to people about how ideas moved through the company, they were always talking about moving the company to someplace that there wasn't a card for. So, Cunningham tweaked the program he had been working on to allow people to type the name of something into the program, and if a card didn't exist, it made a new card where the person could write about the topic themselves. In the summer of 1994, he learned of the World Wide Web and was asked to move his wiki project to the web. It was always technically called wikiwikiweb but when Cunningham wrote the script that made it work it was abbreviated and called just "wiki". [10] 
 
-Wikipedia
+### Wikipedia
 
 Ward Cunningham's wiki laid the foundation for collaboration but it was Jimmy Wales who developed the wiki into its most famous application, Wikipedia, an online organization of researchers committed to writing an encyclopedia for the world. A problem Wales faced as Wikipedia grew was getting everybody to agree to the content that should be provided in an article. Shirky explained this was a problem of collective action, a problem eventually faced by any group of people undertaking a particular effort in a way that made the decision binding on individual members.[11]  Wales, an  Internet entrepreneur,[12] overcame this obstacle by introducing the idea of an arbitration committee to sort out conflicting or contentious information on Wikipedia.
 
-Arbitration Committee
+### Arbitration Committee
 
 The Arbitration Committee was a panel of editors that had the authority to impose binding solutions to disputes between editors. Arbitrators were volunteer users, usually experienced editors and administrators whom the community of editors at large elected to resolve the most complex or intractable disputes that could arise within the community. In addition to its role in dispute resolution, the Committee determined which editors had access to CheckUser and Oversight permissions .[13] 
 
-CheckUser
+### CheckUser
 
 Wikipedia's Checkuser team used a tool to establish whether two or more accounts were being operated by one individual or group of people, and then protect Wikipedia against disruptive or abusive behavior. The tool allowed Checkusers the ability to view a list of all IP addresses used by a user account, a list of all edits made by an IP, or all user accounts that had used an IP address. They could also view a log of all CheckUser actions.[14] 
 
-Oversight
+### Oversight
 
 "Oversight" (the power to suppress edits) was entrusted to a restricted number of users, who could suppress material if it met certain requirements. Use of these tools was monitored by other oversighters who patroled the log, and by the Arbitration Committee.
 
 The suppression feature was approved for use in the following cases:
 
-1.       Removal of non-public personal information, such as phone numbers, home addresses, workplaces or identities of pseudonymous or anonymous individuals who have not made their identity public. 
+Removal of non-public personal information, such as phone numbers, home addresses, workplaces or identities of pseudonymous or anonymous individuals who have not made their identity public. 
 
-2.       Removal of potentially libelous information
+1. Removal of potentially libelous information
+2. Removal of copyright infringement
+3. Hiding of blatant attack names on automated lists and logs, where this does not disrupt edit histories. 
+4. Removal of vandalism.[15]
 
-3.       Removal of copyright infringement
-
-4.       Hiding of blatant attack names on automated lists and logs, where this does not disrupt edit histories. 
-
-5.       Removal of vandalism.[15]
-
-Administrators
+### Administrators
 
 CheckUsers and Oversighters were generally made up of Administrators. Jimmy Wales proposed the idea of an administrator role during the development of the first version of MediaWiki[16]  and directly appointed the first administrators. The English Wikipedia had no official requirements to become an administrator. Anyone could request adminship ("RFA") from the community, regardless of their Wikipedia experience. However, administrators were expected to have the trust and confidence of the community, so requests from users who did not have considerable experience were not usually approved. Any registered editor could comment on a request, and each editor would assess each candidate in their own way.
 
@@ -107,7 +100,9 @@ In order to design the political and economic systems for the internet generatio
 
 While collaborative platforms, on their own were powerful tools, their ability to empower was limited. Wikis could be used as a collaborative forums to bring people together and show support for democratic initiatives. However, Inevitably, these initiatives whether for advocacy issues or for elected representatives are approved by votes. However, wikis lacked a sophisticated structure to store and validate votes to ensure security and transparency. The platforms were also not developed as open source projects that could be shared easy among others involved in the Open World Movement. As Tapscott explained, collaboration is only one of the four principles in the Open World movement. To accelerate the transformation from the industrial age to the age of networked intelligence additional principles needed to be incorporated into collaborative platforms.
 
-Yapese_stone_money_2007.jpgTransparency
+Yapese_stone_money_2007.jpg
+
+## Transparency
 
 Neha Narula was director of research at the Digital Currency Initiative, a part of the MIT Media Lab where she taught courses and led cryptocurrency and blockchain research.[22] She told the story of a culture that lived in Micronesia in the early 1900s, called the Yap whose form of money she found interesting.  "They used these limestone discs called Rai stones." she explained. However, "The Yap didn't actually move the Rai stones around or exchange them the way we do with our coins, because Rai stones could get to be pretty massive." The largest was about four tons and 12 feet across. So the Yap just kept track of who owns part of what stone."
 
@@ -122,11 +117,8 @@ These objects had value because everyone agreed that they did. The Rai stones an
 However, as Tapscott explained, in the rest of the industrial world, people relied on big intermediaries like banks, government, big social media companies, and credit card companies to establish trust in our economy. And these intermediaries performed all the business and transaction logic of every kind of commerce, from authentication, identification of people, through to clearing, settling and record keeping. Overall he thought they did a pretty good job but there were growing problems.[24]
 
 1.       They're were centralized making it them easier to hack than a decentralized system where data is replicated across many systems. 
-
 2.       They excluded billions of people from the global economy who didn't have enough money to have a bank account. 
-
 3.       They slowed things down taking days or weeks to move money through the banking system across a city. 
-
 4.       The intermediaries charged transactions fees for processing, in some cases 10 to 20 percent just to send money to another country. 
 
 5.       They captured people's data, undermining their privacy and not letting people use it in ways to monetize or better manage their lives.[25]
@@ -140,9 +132,7 @@ Nakamoto's blockchain established trust by "collaboration, cryptography and by s
 Rachel Botswan, an author, speaker and lecturer at Oxford University's Saïd Business School noted that, given the problems of intermediaries and rise of new mechanisms such as the blockchain, people had stopped trusting institutions and started trusting strangers. She explained there were three patterns, a "trust stack", that people followed when technology transformed trust between people. 
 
 1.       Trust the idea 
-
 2.       Have confidence in the platform
-
 3.       Use information to decide whether the other person is trustworthy
 
 Botswan explained that trust had only evolved in three significant chapters throughout the course of human history and that the latest evolution was being accelerated with the emergence of the blockchain. Local trust was the first kind that existed until the mid-1800s. It was built around tight-knit relationships. If someone lived in a village where everybody knew one another, and wanted to borrow money, someone  might lend it but if they didn't get paid back everyone else would know they were not trustworthy. They would get a bad reputation, and refuse to do business with them in the future. Trust was mostly local and accountability-based.
@@ -155,7 +145,7 @@ declining. She was stunned by major breaches of trust: the News Corp phone hacki
 
 This led to the rise of the third kind of trust, distributed, for which the blockchain was designed. Like Mancini and Tapscott, Botswan understood the transformation taking place as the Open World Movement pushed people from the Industrial Age to the Age of Networked Intelligence by changing the way people trusted through platforms such as the blockchain.  She noted that the shift would only accelerate with the emergence of the blockchain because it removed the need for any kind of third party to facilitate an exchange and noted how it simplified the "trust stack". With the blockchain "you still have to trust the idea, you have to trust the platform, but you don't have to trust the other person in the traditional sense."[27]
 
-Smart Contracts
+### Smart Contracts
 
 The Bitcoin blockchain was a new way to instill trust for dealing with currencies but a Russian-Canadian programmer and writer named Vitalik Buterin saw the possibibilty for blockchains to be used to keep track of other assets as well. He developed a new blockchain called Ethereum which allowed users to build smart contracts.  A Smart contract was  a contract that self-executed, and handled the enforcement, the management, performance and payment of an agreement.[28]
 
@@ -169,7 +159,7 @@ Mike Schwartz, Partner & Managing Director at Manhattan Beach - Digital Ventures
 
 For Mancini's call to design the political and economic systems for the internet generation. The blockchain added Tapscott's principle of transparency. In terms of democratic systems, wikis could be used to bring people together to collaborate. The blockchain could be used for the crucial democratic functions of voter identity. It could also be used to store votes in a standardized format and universally accessible location that would protect the privacy of the voter. In fact, monetary incentives could be added for people who participated in by agreeing to reveal information about themselves in exchange for payment via crypto currencies. Furthermore, if wikis could bring people together to impose advocacy tactics, the blockchain could be expanded to track to tie actions and tactics to the elected official. Using a unified system to track officials, the block chain data can be shared and used to provide data for other platforms. However, the blockchain still needed to be integrated with the wiki data into a single platform making an app. Tapscott's third principle of sharing was key to the success of this development.  
 
-Sharing
+## Sharing
 
 The way people shared knowledge also changed during the open world movement. As trust and transparency moved from local to institutionalized with the move of people to fast growing cities, the way people shared knowledge changed with the invention of the printing press.
 
@@ -214,84 +204,6 @@ By publishing their designs online, Lang and Stackpole created a distributed R&D
 While Lang and Stackpole used the nonfinancial motivations Shirky described to supply the research and development for their ROV, Jennifer Pahlka was establishing the nonprofit Code for America. Her vision was to bring together coders with city governments to build apps to help communities. When the City of Boston was hit with blizzard that brought 2 feet of snow, it was coder from Code for America who was able to quickly develop an app to geo tag all of the city's fire-hydrants on Google Maps. Having tagged the hydrants, the coder created an adopt-a-fire-hydrant program where resident's could name the hydrant and at the same time volunteer to dig out the hydrant by supplying their contact information. If a volunteer did not dig out the hydrant, it could be transferred to another resident who could rename it. Digging out fire hydrants was a practice many residents already took part in with no recognition, but the additional organization and recognition by the app made adoptions surge and helped the city keep hydrants accessible for emergencies.
 
 Apps created like adopt-a-fire hydrant suggested how government could more like the Internet itself. Pahlka showed that advances in governance could be permission-less, open, and generative. She noted, "It's not just Code for America fellows, there are hundreds of people over the country that are standing and writing civic apps everyday in their own communities." It showed people were standing by to assist with Mancini's call to build the political and economic systems of the internet generation. Furthermore, Torvalds had provided the tool in "Git" to bring together coders into a repository such as GitHub. Github allowed the code to shared with all as open source and also provided a platform for collaboration through it's wikis. The blockchain proved to be the tool to provide transparency. The tools only now needed to be applied together to fulfill Tapscott's fourth pillar of the Open World Movement, empowerment and Mancini's call could finally be answered.
-
- 
-
-Empowerment
-
-·       Zeynep Tufekci: Why Are Social Causes Easy To Launch But Hard To Win?
-
- 
-
-Empowerment
-
-·       How a DApp approve/disapprove could empower
-
-o   Application to civic groups like indivisible
-
-o   Voter registration
-
-o   Reputation Exchange
-
-o   Gaming
-
-·       whether monetary incentives could be included for voters through micropayments using crypto currencies such as Etherium in exchange for revealing a voters personal information?
-
-·       allowing voters to solicit votes from undecided voters on issues they care about in exchange for voting a certain way on an issue they are undecided about.
-
-·       whether these practices could quickly lead to growth in civic participation in governance and be used to make elected officials more accountable and better informed of the desires of their constituents.
-
-Eric Liu: Does My Vote Really Matter?
-
-•                     there is no such thing as not voting. Not voting is voting for everything that you may detest and oppose. Not voting can be dressed up as an act of principled passive resistance, but in fact not voting is actively handing power over to those whose interests are counter to your own and those who would be very glad to take advantage of your absence.
-
-•                     systems that are inclusive are more resilient.
-
-•                     imagine 100 percent. Picture 100 percent, mobilize 100 percent and overnight we get revolution.
-
-•                     There is no place on Earth, no place on Earth that is - in the way the United States is - number one, dedicated to a proposition fueled by this idea that we have a creed that we're supposed to live up to.
-
-•                     have depressingly low levels of civic knowledge, civic engagement, participation, awareness. The whole business of politics has been effectively subcontracted out to a band of professionals - money people, outreach people, message people, research people.
-
-•                     e in the United States are trying to do a pretty audacious thing, hasn't yet been done by humans. Which is to create a mass multicultural democratic republic.
-
-Pia Mancini
-
-•                     A deep belief that we are 21st century citizens doing our very best to interact with 19th century designed institutions built with an information technology of the 15th century. I am convinced that it is up to us to design the political and economic systems for the internet generation.
-
-•                     Democracy OS - a platform that you can use to build a two-way conversation with your constituencies
-
-•                     every little vote becomes like a referendum, which, in some ways, makes democracy less functional. And then there's the issue of secrecy.
-
-Peter Davison - Our Say
-
-Fireplace
-
-L2
-
-·       Zeynep Tufekci: Why Are Social Causes Easy To Launch But Hard To Win?
-
-·       Deborah Gordon: Why Don't Ants Need A Leader?
-
-·       Ezra - Indivisible
-
- 
-
-Ward Cunningham created the Wiki a platform where people can organically build sites and assemble information. Wikis can be created to track approval rating for candidates. They can be quickly  set up by individuals using a standard wiki format. 
-
-Elected officials need to be informed and held accountable. Pia Mancinni tried this with Democracy OS but it was too complicated. Her app focused on approving legislation for disinterested elected officials. What is needed is to focus on the officials themselves. Approval ratings are key. Expensive to do polls all the time so approval ratings need to be tracked real time. Wikis can be created by crowd sourcing and used to hold elected officials accountable to their constituents primarily by positive or negative PR creating an effective approval rating.
-
-Philip Hotchkiss, BigCharts. Approval ratings are like markets. You can either provide content, do transactions or chart it. Approvals along with other key statistics can be posted. They can be expanded to promote protest events related to the official, used for fundraising, and even theoretically to cast votes. Administrators are needed to monitor quality. Assembling key information into easy displays is key to functionality. Especially for pushing to the masses on mobile platforms. 
-
-The approval/disapproval rating offer empowerment. Groups of activists can join together to petition, but do it through a common medium.
-
- 
-
- 
-
-
-
- 
 
 [1] https://en.wikipedia.org/wiki/Pia_Mancini
 
