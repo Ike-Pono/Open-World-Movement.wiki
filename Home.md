@@ -8,10 +8,7 @@ This is the community maintained wiki covering the Open World Movement. It is a 
 
 
 # 'Ike Pono
-***
-
-
-To see clearly; to know definitely; certain knowledge. - Hawaiian Dictionary
+_To see clearly; to know definitely; certain knowledge. - Hawaiian Dictionary_
 
 ## SUMMARY
 
