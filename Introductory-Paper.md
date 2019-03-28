@@ -354,5 +354,3 @@
 <p><a href="#_ftnref80" name="_ftn80">[80]</a> Indivisible Guide 2.0</p>
 <p><a href="#_ftnref81" name="_ftn81">[81]</a> Indivisible Guide 2.0</p>
 <p><a href="#_ftnref82" name="_ftn82">[82]</a> https://blog.seattlepi.com/seattlepolitics/2009/08/03/marching-orders-on-the-right-disrupt-early-and-often/</p>
-<p><a href="#_ednref1" name="_edn1">[i]</a> Rosenblatt, A. (2016).<a href="http://www.huffingtonpost.com/entry/58419d99e4b04587de5de94d">&nbsp;What Did Hillary Clinton Leave on the Social Media Table?</a></p>
-<p>You can find the best <a href="https://html-css-js.com/" rel="nofollow noopener">online HTML, CSS and JS</a> tools at html-css-js.com: editors, code optimizers and more.</p>
