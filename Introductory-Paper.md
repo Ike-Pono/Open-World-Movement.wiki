@@ -1,6 +1,8 @@
-'Ike Pono
+# 'Ike Pono
 
-Designing the Political and Economic Systems of the Internet Generation
+# Designing the Political and Economic Systems of the Internet Generation
+***
+
 
 # FORWARD
 
