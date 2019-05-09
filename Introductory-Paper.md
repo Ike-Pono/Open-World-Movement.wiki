@@ -1,3 +1,6 @@
+# 'Ike Pono - Designing the Political and Economic Systems of the Internet Generation
+***
+
 # FORWARD
 
 Like the Open World Movement, ‘Ike Pono itself is written using the principles of collaboration, transparency, sharing and empowerment. The stories and ideas in this introductory paper are, in effect, crowdsourced from numerous intellectuals into a single document. While the original working document was published by the East-West Center, an editable live version of the document resides on a collaborative wiki found at [https://github.com/Ike-Pono/Open-World-Movement/wiki/Introductory-Paper](https://github.com/Ike-Pono/Open-World-Movement/wiki/Introductory-Paper). 
